@@ -18,7 +18,7 @@
 | Титеева Мария Александровна | Аналитик | Команда мечты | [Страница](https://github.com/TiteevaMaria ) | [Ссылка](https://titeevamaria.github.io/) | - | + | + | - |
 | Турсунов Абдулазиз Акмалович | - | - | - | - | - | - | - | - |
 | Турсунов Джовид Гайбуллоевич | Дизайнер | Команда мечты | [Страница](https://github.com/tursunovjovid ) | [Ссылка](https://tursunovjovid.github.io/site/) | - | - | - | - |
-| Убайдов Сардорбек Асрор угли | Дизайнер | Команда "А" | [Страница] (https://github.com/UbaydovSardorbek) | [Ссылка]  (https://github.com/UbaydovSardorbek/Hello-world) | - | - | - | - |
+| Убайдов Сардорбек Асрор угли | Дизайнер | Команда "А" | [Страница] (https://github.com/UbaydovSardorbek) | - | - | + | - | - |
 | Устинов Максим Викторович | Маркетолог | Команда мечты | [Страница](https://github.com/IVIaximus12) | - | - | + | + | - |
 | Хасанбоев Гуломжон Одилжон угли | - | - | - | - | - | - | - | - |
 | Черников Александр Владимирович | Разработчик | Команда мечты | [Страница](https://github.com/AlexChernikov) | [Ссылка](https://alexchernikov.github.io/) | - | + | + | - |
